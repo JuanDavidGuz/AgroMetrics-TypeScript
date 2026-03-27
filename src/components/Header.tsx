@@ -1,5 +1,6 @@
 import { NavLink } from "react-router";
 import { dashboardData } from "../data/Dashboardconfig";
+import logo from "../assets/Logo moderno AgroMetrics con símbolo natural.png";
 
 export default function Header() {
   return (
@@ -67,7 +68,7 @@ export default function Header() {
           {/* ── Logo ── */}
           <div style={{ flexShrink: 0 }}>
             <img
-              src="src\assets\Logo moderno AgroMetrics con símbolo natural.png"
+              src={logo}
               alt="AgroMetrics logo"
               style={{
                 height: "140px",
